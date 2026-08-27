@@ -10,7 +10,7 @@ Order management microservice for the EcaBookshop system.
 * **Student Number:** 241722038
 * **Slack Handle:** Rethmi Thennakoon
 * **GCP Project ID:** `ecabookshop-app-2026`
-* 
+ 
 
 ## Project Description
 
